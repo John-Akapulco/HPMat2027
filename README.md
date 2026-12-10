@@ -1,6 +1,6 @@
 # HPMat2027 — High-Pressure Materials workshop website
 
-Official public website (Jekyll + Markdown, in English) of HPMat2027 (High-Pressure Materials), a workshop to be held in June 2027 at IC2MP,
+Official public website (Jekyll + Markdown, in English) of HPMat2027 (High-Pressure Materials), a workshop to be held on 7–11 June 2027 at IC2MP,
 UMR 7285 CNRS – Université de Poitiers. Working documents (speaker survey, proposed organisation and fees) are in a separate
 private repository, `HPMat2027-orga`: never put drafts here. It will be hosted at <https://2027.hpmat.org> (static files served by the hpmat.org web server);
 until then it is previewed with GitHub Pages at <https://john-akapulco.github.io/HPMat2027/>.
