@@ -1,0 +1,14 @@
+# Jekyll settings: do not edit from Pages CMS.
+title: HPMat2027
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
+  - .pages.yml
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

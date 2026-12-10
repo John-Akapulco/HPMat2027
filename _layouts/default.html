@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.data.site.banner_title }} — {{ page.title }}</title>
+  {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  {%- assign here = page.url | remove_first: "/" -%}
+  {%- if here == "" -%}{%- assign here = "index.html" -%}{%- endif %}
+  <header class="banner">
+    <div class="wrap">
+      <a class="banner-title" href="index.html">{{ site.data.site.banner_title }}</a>
+      <p class="banner-sub">{{ site.data.site.banner_subtitle }}</p>
+      <p class="banner-meta">{{ site.data.site.banner_meta }}</p>
+    </div>
+  </header>
+  <nav class="menubar" aria-label="Main">
+    <div class="wrap">
+      <ul>
+      {%- for item in site.data.menu %}
+        <li><a href="{{ item.url }}"{% if item.url == here %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+      {%- endfor %}
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <h1>{{ page.title }}</h1>
+    {% if page.notice and page.notice != "" -%}
+    <div class="notice info">{{ page.notice | markdownify }}</div>
+    {%- endif %}
+    {{ content }}
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>{{ site.data.site.footer_text }}</span>
+      <span><a href="mailto:{{ site.data.site.contact_email }}">Contact</a> · <a href="https://hpmat.org">hpmat.org</a></span>
+    </div>
+  </footer>
+</body>
+</html>

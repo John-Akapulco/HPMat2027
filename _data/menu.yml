@@ -1,0 +1,10 @@
+- label: Welcome
+  url: index.html
+- label: Registration
+  url: registration.html
+- label: Program
+  url: program.html
+- label: Practical information
+  url: practical.html
+- label: Committees
+  url: organisation.html

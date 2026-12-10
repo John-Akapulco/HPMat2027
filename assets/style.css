@@ -169,3 +169,4 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .menubar a { padding: 0.6rem 0.6rem; font-size: 0.9rem; }
   .form-frame { min-height: 1800px; }
 }
+.notice p { margin: 0.2rem 0; }

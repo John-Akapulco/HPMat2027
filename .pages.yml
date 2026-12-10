@@ -1,0 +1,80 @@
+# Pages CMS configuration (https://app.pagescms.org): the text editor of the HPMat2027 website.
+media:
+  input: assets/img
+  output: assets/img
+
+content:
+  - name: pages
+    label: Pages
+    type: collection
+    path: pages
+    view:
+      fields: [title, permalink]
+      primary: title
+    filename:
+      template: '{primary}.md'
+      field: create
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+      - name: permalink
+        label: Web address
+        type: string
+        required: true
+        description: "Address of the page, e.g. `/program.html`. Do not change it for an existing page: links to it would break. For a new page, also add it to **Menu**."
+        pattern: '^/[a-z0-9-]+\.html$'
+      - name: notice
+        label: Highlighted notice (optional)
+        type: text
+        description: "Shown in a blue box under the title. Leave empty for none. `**bold**` works."
+      - name: description
+        label: Search-engine summary (optional)
+        type: string
+        hidden: true
+      - name: body
+        label: Page text
+        type: rich-text
+        options:
+          media: false
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
+
+  - name: menu
+    label: Menu
+    type: file
+    path: _data/menu.yml
+    list: true
+    fields:
+      - name: label
+        label: Menu label
+        type: string
+        required: true
+      - name: url
+        label: Page address
+        type: string
+        required: true
+        description: "Without the leading slash, e.g. `program.html`."
+
+  - name: site
+    label: Banner and footer
+    type: file
+    path: _data/site.yml
+    fields:
+      - name: banner_title
+        label: Banner title
+        type: string
+      - name: banner_subtitle
+        label: Banner subtitle
+        type: string
+      - name: banner_meta
+        label: Dates and place (banner)
+        type: string
+      - name: footer_text
+        label: Footer text
+        type: string
+      - name: contact_email
+        label: Contact e-mail
+        type: string
