@@ -1,13 +1,13 @@
 ---
 title: Registration
 permalink: /registration.html
-notice: "**Registration is not open yet.** It will open in March 2027, together with the call for contributed abstracts. The registration form will appear on this page."
-form_url: ""
+notice: "**Registration is open.** The fees and the registration deadline will be announced soon."
+form_url: "https://docs.google.com/forms/d/e/1FAIpQLScLYaOx67uzyOviGsEZ-05W_PVHvTSTwtFx5BCW0YP_DsWI-g/viewform"
 form_button: Register now
 ---
 ## How to register
 
-Fill in the online registration form on this page. It asks for:
+Fill in the online registration form at the bottom of this page. It asks for:
 
 - your contact details and institution;
 - your registration category (student, post-doc, academic, industry);
