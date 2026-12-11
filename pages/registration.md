@@ -11,7 +11,7 @@ Fill in the online registration form at the bottom of this page. It asks for:
 
 - your contact details and institution;
 - your registration category (student, post-doc, academic, industry);
-- the days you will attend (Monday 7 – Friday 11 June 2027) and whether you would like to present a poster or a talk;
+- the days you will attend (Monday 7 – Friday 11 June 2027; partial attendance does not entitle you to a reduced fee) and whether you would like to present a poster or a talk;
 - the workshop dinner, dietary requirements and accessibility needs;
 - how you will pay, and the invoice details.
 
