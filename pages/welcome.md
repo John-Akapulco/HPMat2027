@@ -1,6 +1,7 @@
 ---
 title: Welcome
 permalink: /index.html
+notice: aa
 description: >-
   HPMat2027 — High-Pressure Materials international workshop, Poitiers, France,
   7–11 June 2027.
