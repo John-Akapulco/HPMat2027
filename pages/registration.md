@@ -5,7 +5,7 @@ notice: >-
   **Registration is open.** Places are limited and will be allocated on a
   first-come, first-served basis. The fees and the registration deadline will be
   announced soon.
-form_url: https://docs.google.com/forms/d/e/1FAIpQLScLYaOx67uzyOviGsEZ-05W_PVHvTSTwtFx5BCW0YP_DsWI-g/viewform
+form_url: https://docs.google.com/forms/d/e/1FAIpQLSfzSzEotKPa9LwqZrgISe99C6rBd3bl1Gitb6Rqy3v-sU4lbw/viewform
 form_button: Register now
 ---
 ## How to register
