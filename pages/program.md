@@ -1,7 +1,21 @@
 ---
 title: Program
 permalink: /program.html
-notice: "**The program is not available yet.** The workshop runs from Monday 7 to Friday 11 June 2027. The scientific sessions will be announced in February 2027."
+notice: |-
+  Invited speakers (December 2026)
+
+  Confirmed (listed in order of acceptance):
+
+  Dr Dominique Laniel, University of Edinburgh, United Kingdom
+  Dr Maxim Bykov, Goethe University Frankfurt, Germany
+  Dr Ken Niwa, Nagoya University, Japan
+  Prof. Leonid Dubrovinsky, University of Bayreuth, Germany
+  Dr Kevin Lemoine, CNRS, Clermont-Ferrand, France
+  Dr Florian Trybel, Linköping University, Sweden
+  Prof. Natalia Dubrovinskaia, University of Bayreuth, Germany
+  Dr SylvainPitié , IC2MP CNRS, France
+
+  ... Further speakers to be announced
 ---
 ## Day-by-day schedule
 
