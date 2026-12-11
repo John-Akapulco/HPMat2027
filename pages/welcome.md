@@ -13,7 +13,7 @@ notice: |-
   Dr Kevin Lemoine, CNRS, Clermont-Ferrand, France
   Dr Florian Trybel, Linköping University, Sweden
   Prof. Natalia Dubrovinskaia, University of Bayreuth, Germany
-  Dr SylvainPitié , IC2MP CNRS, France
+  Dr Sylvain Pitié, IC2MP CNRS, France
 
   ... Further speakers to be announced
 description: >-
