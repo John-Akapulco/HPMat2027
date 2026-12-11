@@ -23,7 +23,7 @@ The registration fees and what they include (sessions, lunches, coffee breaks, w
 
 ## Payment
 
-Payment by credit card, purchase order (bon de commande) or bank transfer. Details will be given when registration opens. (TBC)
+Payment by credit card, purchase order (bon de commande) or bank transfer. The payment instructions are sent by e-mail after registration.
 
 ## Visa
 
