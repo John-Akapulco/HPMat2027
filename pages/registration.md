@@ -24,17 +24,17 @@ You will then receive the payment instructions by e-mail.
 
 The registration fees an include: sessions, 5 lunches, coffee breaks (2 per day), 1 Gala workshop dinner (Wednesday), 2 tasting wines events (Monday, Thursday), 1 guided excursion (Wednesday afternoon), 1 guided visit of Poitiers (Friday afternoon), and a farewel drink.
 
-Students: 250 €
+Student: 250 €
 
-Post-docs: 450 €
+Post-doc: 450 €
 
-Academic, researchers: 450 €
+Academic, permanent researcvher: 450 €
 
-Industrials: 650 €
+Industry: 650 €
 
 ## Payment
 
-Payment by credit card, purchase order (bon de commande) or bank transfer. The payment instructions are sent by e-mail after registration.
+Payment by cash, purchase order (bon de commande) or bank transfer. The payment instructions are sent by e-mail after registration.
 
 ## Visa
 
