@@ -6,7 +6,7 @@ notice: |-
 
   Confirmed (listed in order of acceptance):
 
-  - Dr Dominique Laniel, University of Edinburgh, United Kingdom
+  - Dr Dominique **Laniel**, University of Edinburgh, United Kingdom
   - Dr Maxim Bykov, Goethe University Frankfurt, Germany
   - Dr Ken Niwa, Nagoya University, Japan
   - Prof. Leonid Dubrovinsky, University of Bayreuth, Germany
