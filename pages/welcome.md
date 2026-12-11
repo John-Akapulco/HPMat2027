@@ -6,14 +6,14 @@ notice: |-
 
   Confirmed (listed in order of acceptance):
 
-  Dr Dominique Laniel, University of Edinburgh, United Kingdom
-  Dr Maxim Bykov, Goethe University Frankfurt, Germany
-  Dr Ken Niwa, Nagoya University, Japan
-  Prof. Leonid Dubrovinsky, University of Bayreuth, Germany
-  Dr Kevin Lemoine, CNRS, Clermont-Ferrand, France
-  Dr Florian Trybel, Linköping University, Sweden
-  Prof. Natalia Dubrovinskaia, University of Bayreuth, Germany
-  Dr Sylvain Pitié, IC2MP CNRS, France
+  - Dr Dominique Laniel, University of Edinburgh, United Kingdom
+  - Dr Maxim Bykov, Goethe University Frankfurt, Germany
+  - Dr Ken Niwa, Nagoya University, Japan
+  - Prof. Leonid Dubrovinsky, University of Bayreuth, Germany
+  - Dr Kevin Lemoine, CNRS, Clermont-Ferrand, France
+  - Dr Florian Trybel, Linköping University, Sweden
+  - Prof. Natalia Dubrovinskaia, University of Bayreuth, Germany
+  - Dr Sylvain Pitié, IC2MP CNRS, France
 
   ... Further speakers to be announced
 description: >-
