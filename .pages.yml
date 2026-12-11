@@ -29,6 +29,14 @@ content:
         label: Highlighted notice (optional)
         type: text
         description: "Shown in a blue box under the title. Leave empty for none. `**bold**` works."
+      - name: form_url
+        label: Form link (optional)
+        type: string
+        description: "Public link of a Google Form (https://docs.google.com/forms/d/e/.../viewform). The form is shown at the bottom of the page. Leave empty for none."
+      - name: form_button
+        label: Form button text (optional)
+        type: string
+        description: "Text of the button that opens the form in a new tab, e.g. `Register now`."
       - name: description
         label: Search-engine summary (optional)
         type: string

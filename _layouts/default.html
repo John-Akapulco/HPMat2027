@@ -33,6 +33,11 @@
     <div class="notice info">{{ page.notice | markdownify }}</div>
     {%- endif %}
     {{ content }}
+    {% if page.form_url and page.form_url != "" -%}
+    {%- assign sep = "?" -%}{%- if page.form_url contains "?" -%}{%- assign sep = "&" -%}{%- endif %}
+    <p><a class="button" href="{{ page.form_url }}" target="_blank" rel="noopener">{{ page.form_button | default: "Open the form in a new tab" }}</a></p>
+    <iframe class="form-frame" src="{{ page.form_url }}{{ sep }}embedded=true" title="{{ page.title }} form" loading="lazy">Loading the form…</iframe>
+    {%- endif %}
   </main>
 
   <footer>
