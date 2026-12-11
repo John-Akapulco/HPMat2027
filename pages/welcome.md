@@ -1,9 +1,6 @@
 ---
 title: Welcome
 permalink: /index.html
-notice: >-
-  **The workshop is being prepared.** The scientific sessions and the invited
-  speakers will be announced in December 2027.
 description: >-
   HPMat2027 — High-Pressure Materials international workshop, Poitiers, France,
   7–11 June 2027.
