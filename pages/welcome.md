@@ -24,7 +24,10 @@ description: >-
 
 ## Focus
 
-**Boron**, **carbon**, **nitrogen** and other light elements combined with metals under pressure: HP/HT synthesis, structures and bonding
+**Boron**, **carbon**, **nitrogen** and other light elements combined with metals under pressure: 
+
+- HP/HT synthesis, structural characterisations and materials properties 
+- Crystal structure prediction (CSP), accelerated exploration of potential energy surfaces (MLIPs), DFT and chemical bonding analysis
 
 ## Key dates
 
