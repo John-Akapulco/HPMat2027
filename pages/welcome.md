@@ -48,6 +48,19 @@ description: >-
 - HP/HT synthesis, structural characterisations and materials properties 
 - Crystal structure prediction (CSP), accelerated exploration of potential energy surfaces (MLIPs), DFT and chemical bonding analysis
 
+## Topics
+
+- Pressure-induced novel compositions and extended covalent light-element nets
+- Machine-learning interatomic potentials and foundation models for materials under pressure
+- Crystal structure prediction (random search, evolutionary and global optimisation methods)
+- High-pressure synthesis and in-situ characterisation (DAC, XRD, Raman, shock)
+- Polynitrogen compounds and high-energy-density materials
+- Metals + main-group elements under pressure
+- Chemical bonding in extended solids (COHP/COBI, ELF, QTAIM, electron counting)
+- Metastability and recoverability: phonons, elastic stability, molecular dynamics
+- Hands-on tutorials on CSP codes (MAGUS, ForCSP), DFT calculations and crystallography codes
+- Data-driven materials discovery, databases and automated / AI-driven workflows
+
 ## Key dates
 
 - **December 2026** — Scientific sessions, invited speakers and committees announced.
