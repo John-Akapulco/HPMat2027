@@ -50,15 +50,16 @@ description: >-
 
 ## Topics
 
+- Metals + main-group elements under pressure, focus on BORON/CARBON/NITROGEN+M.
 - Pressure-induced novel compositions and extended covalent light-element nets
 - Machine-learning interatomic potentials and foundation models for materials under pressure
 - Crystal structure prediction (random search, evolutionary and global optimisation methods)
 - High-pressure synthesis and in-situ characterisation (DAC, XRD, Raman, shock)
 - Polynitrogen compounds and high-energy-density materials
-- Metals + main-group elements under pressure
+
 - Chemical bonding in extended solids (COHP/COBI, ELF, QTAIM, electron counting)
 - Metastability and recoverability: phonons, elastic stability, molecular dynamics
-- Hands-on tutorials on CSP codes (MAGUS, ForCSP), DFT calculations and crystallography codes
+- Hands-on tutorials on CSP codes (eg ForCSP evolutionnary code, open source), DFT calculations and crystallography codes
 - Data-driven materials discovery, databases and automated / AI-driven workflows
 
 ## Key dates
@@ -77,6 +78,18 @@ description: >-
 Gilles Frapper (IC2MP, UMR 7285 CNRS – Université de Poitiers, France), chair.
 Contact: [gilles.frapper@univ-poitiers.fr](mailto:gilles.frapper@univ-poitiers.fr)
 
+Morgan Redington and Sylvain Pitié, co-chairs
+
+Members of the Applied Quantum Chemistry research group of MediaCat E4 of IC2MP, co-lead Frédéric Guégan and Gilles Frapper
+
 ## Acknowledgement
 
 Sponsors and supporting institutions will be listed here. (TBC)
+
+Hosted by INSPE de Poitiers
+
+founded by:
+
+- CARMEN MSCA program (Horizon Europe 2026-2028)
+- OpenBar, ANR project
+- Invited speakers' own funding (travel to and from Poitiers)
